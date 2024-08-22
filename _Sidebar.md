@@ -16,3 +16,6 @@
 
 [Adjuvants and natural products](https://github.com/OpenSourceMycetoma/Adjuvant-Screen)
 
+## Archived work
+
+[[Protein modelling]]
