@@ -1,0 +1,2 @@
+@meh-cyprian to proceed to try to model fenarimol compounds in potential protein target (described https://github.com/OpenSourceMycetoma/Series-1-Fenarimols/issues/68#issuecomment-1546869698 or to clarify what more data are needed. Aim is to better understand the SAR via docking vs homology model of protein. @osmanwa also interested in this area, has been in touch with @wwjvdsande and @mattodd by email, and can report back.
+
