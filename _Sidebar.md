@@ -4,16 +4,15 @@
 
 ## Series and Sources
 
-[[Series 1 - Fenarimols]]
+[Series 1 - Fenarimols](https://github.com/OpenSourceMycetoma/Series-1-Fenarimols)
 
-[[Series 2 - 2-Aminothiazoles]]
+[Series 2 - 2-Aminothiazoles](https://github.com/OpenSourceMycetoma/Series-2-Aminothiazoles/wiki)
 
-[[Series 3 - Phenothiazines]]
+[Series 3 - Phenothiazines](https://github.com/OpenSourceMycetoma/Series-3-Phenothiazines)
 
-[[Series 5 - Benzimidazoles and benzoxazoles]]
+[Series 5 - Benzimidazoles and benzoxazoles](https://github.com/OpenSourceMycetoma/series-5-benzimidazoles)
 
-[[Series 6 - Ketoximes ]]
+[Series 6 - Ketoximes ](https://github.com/OpenSourceMycetoma/Series-6-Ketoximes)
 
-[[Natural products]]
+[Adjuvants and natural products](https://github.com/OpenSourceMycetoma/Adjuvant-Screen)
 
-[[Existing drugs]]
